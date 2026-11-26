@@ -4,8 +4,11 @@ title: About me
 ---
 
 # Work
+### Vanderbilt University : <span style="display: inline-block; text-align: right;">*August 2026 - Present*</span>
 
-### University of Chicago : <span style="display: inline-block; text-align: right;">*August 2023 - Present*</span>
+I am an Assistant Professor of the Practice at the College of Connected Computing, Vanderbilt University. My duties involve instruction in CCC's Data Science and Computing curriculum, as well as academic service to the department, that ranges from curriculum development to undergraduate mentorship. I strive to inculcate a practice-first approach to teaching that empowers curious, self-directed learners to apply lessons from the classroom to a myriad of real-world problems of their choosing.
+
+### University of Chicago : <span style="display: inline-block; text-align: right;">*August 2023 - July 2026*</span>
 
 * **Teaching**: I have been the instructor of record for Data Science and Computer Science courses at the University of Chicago and the City Colleges of Chicago.
 
